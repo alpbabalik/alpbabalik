@@ -1,43 +1,37 @@
-# Hi, I’m Alp 👋  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:6E3CBC&height=200&section=header&text=Hi%20I'm%20Alp%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 
 🚀 Software Engineer & Tech Enthusiast  
-🎓 M.S. in Computer Science (in progress) @ Georgia Tech
-🌐 Passionate about AI, scalable cloud systems, and emerging technologies  
+🎓 M.S. in Computer Science (in progress) @ Georgia Tech  
+🌐 Focused on AI, scalable cloud systems, and emerging technologies  
 ✈️ Exploring autonomy, drones, and robotics as the future of intelligent systems  
-
 
 ---
 
 ### 💡 About Me
-- Passionate about **AI & Intelligent Systems** and how they reshape enterprise workflows and decision-making
-- Focused on **Designing and Building Scalable Systems** — creating **secure, resilient, and high-performance cloud architectures** powered by distributed services and modern software engineering practices
-- Exploring **Autonomous & Emerging Tech**, from UAVs to robotics, and their impact on future industries  
-- I enjoy **collaborating with teams and organizations** to apply these technologies in impactful ways  
+- Fascinated by **AI & Intelligent Systems** and their role in reshaping enterprise workflows and decision-making  
+- Committed to **Designing and Building Scalable Systems** — creating **secure, resilient, and high-performance cloud architectures** powered by distributed services and modern engineering practices  
+- Engaged in **Autonomous & Emerging Tech** — from UAVs to robotics — and curious about their potential to transform future industries  
+- Enjoy working with **teams and organizations** to apply these technologies in meaningful ways  
+
 
 ---
 ### 🛠️ Tech I Work With  
 
 **Languages & Frameworks**  
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white) 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) 
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white) 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?logo=node.js&logoColor=white) 
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) 
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)  
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,cs,nodejs,go,postgres" />
+</p>
 
 **AI / Data / Robotics**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) 
-![ROS2](https://img.shields.io/badge/ROS2-22314E?logo=ros&logoColor=white) 
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)  
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,opencv,ros,pandas" />
+</p>
 
 **Cloud & DevOps**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white) 
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) 
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white) 
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white) 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)  
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,terraform,jenkins,githubactions" />
+</p>
+
 
 
 ---
@@ -46,20 +40,15 @@
 - 🏦 **Pricing Simulation Engine** – Automated recurring simulations, saving 4+ hours of manual work weekly  
 - 🤖 **UAV Autonomy Experiments** – Prototyping with PX4 + ROS2 for drone navigation and landing  
 
-
-### 📊 GitHub Stats & Activity
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alpbabalik&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=prs,issues,contribs,reviews" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alpbabalik&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alpbabalik&theme=tokyo-night&hide_border=true"/>
-</p>
-
 ---
----
-
 ### 📫 Connect with Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alpbabalik)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/alpbabalik)  
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/alpbabalik">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/alpbabalik">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+  
