@@ -1,7 +1,7 @@
 # Hi, I’m Alp 👋  
 
-🚀 Software Engineer & Tech Entrepreneur  
-🎓 Master’s in Computer Science @ Georgia Tech  
+🚀 Software Engineer & Tech Enthusiast  
+🎓 M.S. in Computer Science (in progress) @ Georgia Tech
 🌐 Passionate about AI, scalable cloud systems, and emerging technologies  
 ✈️ Exploring autonomy, drones, and robotics as the future of intelligent systems  
 
@@ -9,9 +9,9 @@
 ---
 
 ### 💡 About Me
-- Passionate about **AI & Intelligent Systems** and how they reshape enterprise workflows and decision-making  
+- Passionate about **AI & Intelligent Systems** and how they reshape enterprise workflows and decision-making
+- Focused on **Designing and Building Scalable Systems** — creating **secure, resilient, and high-performance cloud architectures** powered by distributed services and modern software engineering practices
 - Exploring **Autonomous & Emerging Tech**, from UAVs to robotics, and their impact on future industries  
-- Focused on **Modern Software Platforms** — building scalable, secure, and high-performance cloud systems with distributed architectures and low-code development  
 - I enjoy **collaborating with teams and organizations** to apply these technologies in impactful ways  
 
 ---
@@ -49,7 +49,7 @@
 
 ### 📊 GitHub Stats & Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alpbabalik&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=alpbabalik&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=prs,issues,contribs,reviews" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=alpbabalik&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
